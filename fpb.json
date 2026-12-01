@@ -2910,6 +2910,14 @@
                                  ]
                               },
                               {
+                                 "url": "https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-es",
+                                 "title": "Anatomía de Tor",
+                                 "author": "Alessandro Greco",
+                                 "notes": [
+                                    "PDF, EPUB"
+                                 ]
+                              },
+                              {
                                  "url": "https://github.com/brunocascio/docker-espanol#docker",
                                  "title": "Docker",
                                  "author": "Bruno Cascio",
@@ -4579,10 +4587,6 @@
                            "title": "آموزش اسپرينگ"
                         },
                         {
-                           "url": "https://toplearn.com/courses/85/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%AC%D8%A7%D9%88%D8%A7-%D8%A7%D8%B2-%D8%B5%D9%81%D8%B1",
-                           "title": "آموزش جاوا از صفر"
-                        },
-                        {
                            "url": "https://github.com/raaminz/training/tree/master/slides/hibernate",
                            "title": "آموزش هايبرنيت"
                         }
@@ -4672,12 +4676,13 @@
                      "section": "Python",
                      "entries": [
                         {
-                           "url": "https://python.coderz.ir",
+                           "url": "https://web.archive.org/web/20230602123214/https://python.coderz.ir/",
                            "title": "پایتون به پارسی",
                            "author": "سعید درویش‏",
                            "notes": [
                               "HTML"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://github.com/ftg-iran/aip-persian",
@@ -6005,9 +6010,10 @@
                            "author": "Shivom Classes"
                         },
                         {
-                           "url": "https://masterprogramming.in/learn-c-language-tutorial-in-hindi/",
+                           "url": "https://web.archive.org/web/20250322024253/https://masterprogramming.in/learn-c-language-tutorial-in-hindi/",
                            "title": "C Tutorial by Masterprogramming.in | Hindi",
-                           "author": "Jeetu Sahu"
+                           "author": "Jeetu Sahu",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://programming-tutorial-hindi.blogspot.com/p/index.html",
@@ -7463,6 +7469,14 @@
                         {
                            "section": "Sistemi",
                            "entries": [
+                              {
+                                 "url": "https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-it",
+                                 "title": "Anatomia di Tor",
+                                 "author": "Alessandro Greco",
+                                 "notes": [
+                                    "PDF, EPUB"
+                                 ]
+                              },
                               {
                                  "url": "https://www.disi.unige.it/person/DelzannoG/BIOMED/Programmazione-C/dispense_avanzate_C.pdf",
                                  "title": "Programmazione di Sistema in Linguaggio C - Esempi ed esercizi",
@@ -19627,6 +19641,15 @@
                            "accessNotes": " :construction: in process"
                         },
                         {
+                           "url": "https://py.geocompx.org",
+                           "title": "Geocomputation with Python",
+                           "author": "Michael Dorman, Anita Graser, Jakub Nowosad, Robin Lovelace",
+                           "notes": [
+                              "HTML",
+                              "CC BY-NC-SA"
+                           ]
+                        },
+                        {
                            "url": "https://geographicdata.science/book/",
                            "title": "Geographic Data Science with Python",
                            "author": "Sergio Rey, Dani Arribas-Bel, Levi John Wolf",
@@ -25433,7 +25456,7 @@
                      "section": "Kubernetes",
                      "entries": [
                         {
-                           "url": "https://livro.descomplicandokubernetes.com.br",
+                           "url": "https://github.com/badtuxx/DescomplicandoKubernetes",
                            "title": "Descomplicando Kubernetes",
                            "author": "Jeferson Fernando"
                         },
@@ -25646,12 +25669,13 @@
                            "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "https://www.dcc.ufrj.br/~fabiom/mab225/PensandoTkinter.pdf",
+                           "url": "https://web.archive.org/web/20250628053832/https://dcc.ufrj.br/~fabiom/mab225/PensandoTkinter.pdf",
                            "title": "Pensando Tkinter",
                            "author": "Steven Ferg",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://penseallen.github.io/PensePython2e",
@@ -26239,6 +26263,14 @@
                         {
                            "section": "Работа с сетью",
                            "entries": [
+                              {
+                                 "url": "https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-ru",
+                                 "title": "Анатомия Tor",
+                                 "author": "Alessandro Greco",
+                                 "notes": [
+                                    "PDF, EPUB"
+                                 ]
+                              },
                               {
                                  "url": "http://networksciencebook.com",
                                  "title": "Наука о Сетях",
@@ -32442,6 +32474,15 @@
                            ]
                         },
                         {
+                           "url": "https://1000os.seiya.me/en",
+                           "title": "Operating System in 1,000 Lines",
+                           "author": "Seiya Nuta",
+                           "notes": [
+                              "HTML",
+                              "CC BY"
+                           ]
+                        },
+                        {
                            "url": "https://github.com/tuhdo/os01/releases/tag/0.0.1",
                            "title": "Operating Systems: From 0 to 1",
                            "author": "Tu, Ho Doang",
@@ -33114,6 +33155,14 @@
                         {
                            "url": "https://toc.cryptobook.us",
                            "title": "A Graduate Course in Applied Cryptography"
+                        },
+                        {
+                           "url": "https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-en",
+                           "title": "Anatomy of Tor",
+                           "author": "Alessandro Greco",
+                           "notes": [
+                              "PDF, EPUB"
+                           ]
                         },
                         {
                            "url": "https://www.crypto101.io",
@@ -34538,17 +34587,17 @@
                      "section": "Java",
                      "entries": [
                         {
-                           "url": "https://www.cp.eng.chula.ac.th/books/ds-vjjv/",
+                           "url": "https://www-old.cp.eng.chula.ac.th/books/ds-vjjv/",
                            "title": "โครงสร้างข้อมูลฉบับวาจาจาวา",
                            "author": "สมชาย ประสิทธิ์จูตระกูล"
                         },
                         {
-                           "url": "https://www.cp.eng.chula.ac.th/books/java101-lb/",
+                           "url": "https://www-old.cp.eng.chula.ac.th/books/java101-lb/",
                            "title": "แบบฝึกปฏิบัติฉบับวาจาจาวา",
                            "author": "สมชาย ประสิทธิ์จูตระกูล"
                         },
                         {
-                           "url": "https://www.cp.eng.chula.ac.th/wp-content/uploads/2022/01/JavaProg_vjjv_3.0.1.pdf",
+                           "url": "https://www-old.cp.eng.chula.ac.th/wp-content/uploads/2022/01/JavaProg_vjjv_3.0.1.pdf",
                            "title": "เริ่มเรียนเขียนโปรแกรมฉบับวาจาจาวา",
                            "author": "สมชาย ประสิทธิ์จูตระกูล",
                            "notes": [
@@ -34556,7 +34605,7 @@
                            ]
                         },
                         {
-                           "url": "https://www.cp.eng.chula.ac.th/books/bp-vjjv/",
+                           "url": "https://www-old.cp.eng.chula.ac.th/books/bp-vjjv/",
                            "title": "เริ่มเรียนเขียนโปรแกรม: ฉบับวาจาจาวา",
                            "author": "สมชาย ประสิทธิ์จูตระกูล"
                         },
@@ -34583,7 +34632,7 @@
                      "section": "Python",
                      "entries": [
                         {
-                           "url": "https://www.cp.eng.chula.ac.th/books/python101/",
+                           "url": "https://www-old.cp.eng.chula.ac.th/books/python101/",
                            "title": "Python ๑๐๑",
                            "author": "กิตติภณ พละการ, กิตติภพ พละการ, สมชาย ประสิทธิ์จูตระกูล, สุกรี สินธุภิญโญ"
                         }
@@ -35631,6 +35680,14 @@
                            "author": "阮奇桢",
                            "notes": [
                               "HTML"
+                           ]
+                        },
+                        {
+                           "url": "https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-zh-Hans",
+                           "title": "Tor 解剖",
+                           "author": "Alessandro Greco",
+                           "notes": [
+                              "PDF, EPUB"
                            ]
                         }
                      ],
