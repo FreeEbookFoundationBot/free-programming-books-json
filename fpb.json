@@ -1661,12 +1661,13 @@
                      "section": "Groovy",
                      "entries": [
                         {
-                           "url": "http://examples.oreilly.de/openbooks/pdf_groovyger.pdf",
+                           "url": "https://web.archive.org/web/20250902131237/http://examples.oreilly.de/openbooks/pdf_groovyger.pdf",
                            "title": "Groovy für Java-Entwickler",
                            "author": "Jörg Staudemeyer",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -2093,20 +2094,22 @@
                            "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "http://examples.oreilly.de/openbooks/pdf_rubyonrailsbasger.pdf",
+                           "url": "https://web.archive.org/web/20251128144655/http://examples.oreilly.de/openbooks/pdf_rubyonrailsbasger.pdf",
                            "title": "Praxiswissen Ruby On Rails",
                            "author": "Denny Carl",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "http://examples.oreilly.de/openbooks/pdf_railsckbkger.pdf",
+                           "url": "https://web.archive.org/web/20251128144707/http://examples.oreilly.de/openbooks/pdf_railsckbkger.pdf",
                            "title": "Rails Kochbuch",
                            "author": "Rob Orsini",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "http://openbook.rheinwerk-verlag.de/ruby_on_rails/",
@@ -2219,6 +2222,15 @@
                            "author": "Sascha Kersken",
                            "notes": [
                               "Online"
+                           ]
+                        },
+                        {
+                           "url": "https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/KI-vom-Token-zur-Erkenntnis-DE.pdf",
+                           "title": "KI – vom Token zur Erkenntnis",
+                           "author": "Markus Vollmann",
+                           "notes": [
+                              "PDF",
+                              "CC BY-NC-SA"
                            ]
                         },
                         {
@@ -3118,6 +3130,14 @@
                   {
                      "section": "Go",
                      "entries": [
+                        {
+                           "url": "https://oshy.tech/blog/aprender-go/",
+                           "title": "Aprender Go: guía para programadores que ya saben programar",
+                           "author": "OshyTech",
+                           "notes": [
+                              "HTML"
+                           ]
+                        },
                         {
                            "url": "https://raulexposito.com/the-little-go-book-en-castellano.html",
                            "title": "El pequeño libro Go",
@@ -4512,6 +4532,15 @@
                   {
                      "section": "رایانش ابری",
                      "entries": [
+                        {
+                           "url": "https://book.ceph-s3.ir/fa/",
+                           "title": "راهنمای جامع Ceph‏",
+                           "author": "رامین نجارباشی‏",
+                           "notes": [
+                              "HTML, PDF, EPUB",
+                              "CC BY-NC-SA‏"
+                           ]
+                        },
                         {
                            "url": "http://docs.occc.ir/books/Main%20Book-20110110_2.pdf",
                            "title": "رایانش ابری",
@@ -7770,12 +7799,13 @@
                                  ]
                               },
                               {
-                                 "url": "https://nicolaiarocci.com/mongodb/il-piccolo-libro-di-mongodb.pdf",
+                                 "url": "https://web.archive.org/web/20160629230644/http://nicolaiarocci.com/mongodb/il-piccolo-libro-di-mongodb.pdf",
                                  "title": "Il piccolo libro di MongoDB",
                                  "author": "Karl Seguin,",
                                  "notes": [
                                     "PDF"
-                                 ]
+                                 ],
+                                 "accessNotes": " :card_file_box: archived"
                               },
                               {
                                  "url": "http://www.html.it/guide/redis-la-guida/?cref=system",
@@ -8046,12 +8076,13 @@
                            "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "http://www.discretephysics.org/MANUALI/Latex.pdf",
+                           "url": "https://web.archive.org/web/20210819223506/http://www.discretephysics.org/MANUALI/Latex.pdf",
                            "title": "Il LaTex mediante esempi",
                            "author": "E. Tonti",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://users.dimi.uniud.it/~gianluca.gorni/TeX/itTeXdoc/impara_latex.pdf",
@@ -11027,10 +11058,6 @@
                            "url": "https://wikidocs.net/book/4315",
                            "title": "Must Learning with R (개정판)",
                            "author": "DoublekPark 외 1명"
-                        },
-                        {
-                           "url": "http://www.openstatistics.net/ko.html",
-                           "title": "The R Manuals (translated in Korean)"
                         }
                      ],
                      "subsections": []
@@ -11062,10 +11089,6 @@
                            "url": "https://rinthel.github.io/rust-lang-book-ko/",
                            "title": "러스트 프로그래밍 언어",
                            "author": "스티브 클라브닉, 캐롤 니콜스"
-                        },
-                        {
-                           "url": "http://rust-lang.xyz",
-                           "title": "예제로 배우는 Rust 프로그래밍"
                         },
                         {
                            "url": "https://indosaram.github.io/rust-python-book/",
@@ -17326,6 +17349,13 @@
                               "HTML",
                               "CC BY"
                            ]
+                        },
+                        {
+                           "url": "https://leanprover-community.github.io/mathematics_in_lean/",
+                           "title": "Mathematics in Lean",
+                           "author": "Jeremy Avigad, Patrick Massot",
+                           "notes": [],
+                           "manualReviewRequired": true
                         }
                      ],
                      "subsections": []
@@ -26089,8 +26119,9 @@
                      "section": "PHP",
                      "entries": [
                         {
-                           "url": "http://php.punctsivirgula.ro",
-                           "title": "PHP"
+                           "url": "https://web.archive.org/web/20260906083226/http://php.punctsivirgula.ro",
+                           "title": "PHP",
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -28582,6 +28613,15 @@
                      "section": "Artificial Intelligence",
                      "entries": [
                         {
+                           "url": "https://github.com/ai-and-human/AI-From-Token-to-Insight/blob/main/AI-From-Token-to-Insight-EN.pdf",
+                           "title": "AI – From Token to Insight",
+                           "author": "Markus Vollmann",
+                           "notes": [
+                              "PDF",
+                              "CC BY-NC-SA"
+                           ]
+                        },
+                        {
                            "url": "https://hallieren.github.io/ai-agent-evaluation/",
                            "title": "AI Agent Evaluation",
                            "author": "Hallie Ren",
@@ -29130,6 +29170,15 @@
                            "accessNotes": "account required"
                         },
                         {
+                           "url": "https://book.ceph-s3.ir/en/",
+                           "title": "The Comprehensive Ceph Guide",
+                           "author": "Ramin Najarbashi",
+                           "notes": [
+                              "HTML, PDF, EPUB",
+                              "CC BY-NC-SA"
+                           ]
+                        },
+                        {
                            "url": "https://azure.microsoft.com/en-us/campaigns/developer-guide/",
                            "title": "The Developer’s Guide to Azure"
                         }
@@ -29579,11 +29628,6 @@
                            "url": "https://datascienceatthecommandline.com/2e/",
                            "title": "Data Science at the Command Line",
                            "author": "Jeroen Janssens"
-                        },
-                        {
-                           "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
-                           "title": "Data Science with Python",
-                           "author": "freeCodeCamp"
                         },
                         {
                            "url": "https://allendowney.github.io/ElementsOfDataScience/README.html",
@@ -37660,14 +37704,6 @@
                            "url": "https://nakerah.net/podcast",
                            "title": "Nakerah Podcast‏",
                            "author": "Nakerah Network‏",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
-                           "url": "https://nullplus.plus",
-                           "title": "null++:‎ بالعربي",
-                           "author": "Mohamed Luay, Ahmad Alfy‏",
                            "notes": [
                               "podcast"
                            ]
@@ -48003,6 +48039,11 @@
                            "author": "Luis Amaral, Helio Tejedor, Luiz Alves"
                         },
                         {
+                           "url": "https://www.youtube.com/watch?v=LHBE6Q9XlzI",
+                           "title": "Python for Data Science - Course for Beginners",
+                           "author": "freeCodeCamp.org"
+                        },
+                        {
                            "url": "https://www.edx.org/course/analytics-edge-mitx-15-071x-3",
                            "title": "The Analytics Edge"
                         },
@@ -49462,6 +49503,11 @@
                            "url": "https://github.com/samanthaming/Flexbox30",
                            "title": "Flexbox in 30 Days",
                            "author": "Samantha Ming"
+                        },
+                        {
+                           "url": "https://www.zamacademy.com/courses/html",
+                           "title": "Free HTML Course for Beginners",
+                           "author": "ZAM Academy"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PLErOmyzRKOCptjkM-mOfveYlgKQEx1AAf",
@@ -55680,11 +55726,6 @@
                            "author": "Amirahmad Adibi‏"
                         },
                         {
-                           "url": "https://mskm.ir/category/programming/kotlin/",
-                           "title": "دوره آموزشی کاتلین",
-                           "author": "Mehrdad Dolatkhah‏"
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLoBWKLYZlNi7lecoeYXHC868ZH_AE1uXg",
                            "title": "دوره رایگان برنامه نویسی اندروید",
                            "author": "Omid Sharifmehr‏"
@@ -55749,7 +55790,7 @@
                      "section": "PHP",
                      "entries": [
                         {
-                           "url": "https://sokanacademy.com/courses/php/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-PHP",
+                           "url": "https://sokanacademy.com/academy/courses/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-php",
                            "title": "آموزش پی‌اچ‌پی - سکان آکادمی",
                            "author": "Behzad Moradi‏"
                         },
@@ -56401,9 +56442,10 @@
                            "author": "Grafikart"
                         },
                         {
-                           "url": "http://fr.html.net/tutorials/php/",
+                           "url": "https://web.archive.org/web/20240910130245/http://fr.html.net/tutorials/php/",
                            "title": "Tutoriel PHP",
-                           "author": ""
+                           "author": "",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PLEagTQfI6nPN2sdrLWhX_hO1pMOmC9JGU",
@@ -59196,14 +59238,6 @@
                                  "url": "https://www.youtube.com/playlist?list=PLy-CGmBdq2VGQGbhmSQEOD3Ty-Fp19pGC",
                                  "title": "Flask (Python) In Hindi",
                                  "author": "HindiSiksha"
-                              },
-                              {
-                                 "url": "https://learnwith.campusx.in/courses/Flask-for-Machine-Learning-Introduction-to-Flask--Dynamic-URL-Redirection-URL-Building-Jinja-Templates-Forms--Input-Validation-Databases-Sessions-Cookies-Training--Deloyment-of-ML-Model-6658698ad54433398d1a487b",
-                                 "title": "Flask for Machine Learning",
-                                 "author": "Mohammed Misbahullah Sheriff",
-                                 "notes": [
-                                    "CampusX"
-                                 ]
                               },
                               {
                                  "url": "https://www.youtube.com/playlist?list=PLQ623tNax05w6xydSxUSWpBuIUDe_SBNb",
@@ -66569,8 +66603,9 @@
                      "section": "Arduino",
                      "entries": [
                         {
-                           "url": "https://www.electrofun.pt/blog/curso-arduino-0-introducao/",
-                           "title": "Curso Arduino"
+                           "url": "https://web.archive.org/web/20260124145412/https://www.electrofun.pt/blog/curso-arduino-0-introducao/",
+                           "title": "Curso Arduino",
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -66579,8 +66614,9 @@
                      "section": "Raspberry Pi",
                      "entries": [
                         {
-                           "url": "https://www.electrofun.pt/blog/curso-raspberry-pi-1-introducao-indice/",
-                           "title": "Curso Raspberry Pi"
+                           "url": "https://web.archive.org/web/20241222061025/https://www.electrofun.pt/blog/curso-raspberry-pi-1-introducao-indice/",
+                           "title": "Curso Raspberry Pi",
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
