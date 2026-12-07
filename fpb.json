@@ -260,7 +260,7 @@
                      "section": "Security",
                      "entries": [
                         {
-                           "url": "https://mohamedation.com/securing-wifi/ar/",
+                           "url": "https://mohamedation.github.io/securing-wifi/ar/",
                            "title": "تأمين الشبكات اللاسلكية للمستخدم المنزلي",
                            "author": "Mohamed Adel‏",
                            "notes": [
@@ -16154,14 +16154,6 @@
                            ]
                         },
                         {
-                           "url": "https://www.patterns.dev",
-                           "title": "Patterns.dev",
-                           "author": "Lydia Hallie, Addy Osmani",
-                           "notes": [
-                              "HTML"
-                           ]
-                        },
-                        {
                            "url": "https://github.com/mjavascript/practical-modern-javascript",
                            "title": "Practical Modern JavaScript",
                            "author": "Nicolas Bevacqua",
@@ -16896,14 +16888,6 @@
                               {
                                  "url": "http://code.tutsplus.com/tutorials/intro-to-the-react-framework--net-35660",
                                  "title": "Intro to the React Framework"
-                              },
-                              {
-                                 "url": "https://www.patterns.dev",
-                                 "title": "Learning Patterns",
-                                 "author": "Lydia Hallie, Addy Osmani",
-                                 "notes": [
-                                    "HTML, EPUB, PDF"
-                                 ]
                               },
                               {
                                  "url": "https://scotch.io/tutorials/learning-react-getting-started-and-concepts",
@@ -25616,13 +25600,6 @@
                         {
                            "url": "http://br.phptherightway.com",
                            "title": "PHP Do jeito certo"
-                        },
-                        {
-                           "url": "https://phpunit.de/manual/current/pt_br/index.html",
-                           "title": "PHPUnit",
-                           "notes": [
-                              "PDF, EPUB, MOBI"
-                           ]
                         }
                      ],
                      "subsections": [
@@ -25779,14 +25756,6 @@
                            "url": "http://www.uesc.br/editora/livrosdigitais2/analiseexploratoria_r.pdf",
                            "title": "Análise Exploratória de Dados usando o R",
                            "author": "Enio Jelihovschi",
-                           "notes": [
-                              "PDF"
-                           ]
-                        },
-                        {
-                           "url": "https://biblioteca.unisced.edu.mz/pdfjs/web/viewer.html?file=https://biblioteca.unisced.edu.mz/bitstream/123456789/2209/1/Fundamentos%20Estat%c3%adsticos%20de%20Ci%c3%aancia%20dos%20Dados.pdf",
-                           "title": "Fundamentos Estatísticos de Ciência dos Dados",
-                           "author": "Renato Assunção",
                            "notes": [
                               "PDF"
                            ]
@@ -26085,8 +26054,9 @@
                      "section": "Javascript",
                      "entries": [
                         {
-                           "url": "https://marplo.net/javascript",
-                           "title": "Curs si Tutoriale JavaScript"
+                           "url": "https://web.archive.org/web/20250709224607/https://marplo.net/javascript",
+                           "title": "Curs si Tutoriale JavaScript",
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -34916,11 +34886,6 @@
                   {
                      "section": "HTML and CSS",
                      "entries": [
-                        {
-                           "url": "http://sercaneraslan.com/css/",
-                           "title": "CSS Giriş",
-                           "author": "Sercan Eraslan"
-                        },
                         {
                            "url": "http://www.htmldersleri.org",
                            "title": "HTML'e Giriş"
@@ -59074,12 +59039,9 @@
                      "section": "Python",
                      "entries": [
                         {
-                           "url": "https://replit.com/learn/code-with-harry-100-doc",
+                           "url": "https://www.youtube.com/playlist?list=PLu0W_9lII9agwh1XjRt242xIpHhPT2llg",
                            "title": "100 Days of Code (Hindi) - Python Course",
-                           "author": "CodeWithHarry",
-                           "notes": [
-                              "replit"
-                           ]
+                           "author": "CodeWithHarry"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PLbGui_ZYuhijd1hUF2VWiKt8FHNBa7kGb",
