@@ -8473,12 +8473,13 @@
                                  "author": "床井浩平"
                               },
                               {
-                                 "url": "https://developer.apple.com/jp/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/Introduction/Introduction.html",
+                                 "url": "https://web.archive.org/web/20170616044853/https://developer.apple.com/jp/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/Introduction/Introduction.html",
                                  "title": "iOS OpenGL ES プログラミングガイド",
                                  "author": "Apple Developer",
                                  "notes": [
                                     "HTML"
-                                 ]
+                                 ],
+                                 "accessNotes": " :card_file_box: archived"
                               },
                               {
                                  "url": "https://colorful-pico.net/introduction-to-addon-development-in-blender/2.7/",
@@ -9708,8 +9709,9 @@
                            "author": "るびきち"
                         },
                         {
-                           "url": "http://www.fan.gr.jp/~ring/doc/elisp_20/elisp.html",
-                           "title": "GNU Emacs Lispリファレンスマニュアル"
+                           "url": "https://web.archive.org/web/20220408160737/http://www.fan.gr.jp/~ring/doc/elisp_20/elisp.html",
+                           "title": "GNU Emacs Lispリファレンスマニュアル",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://web.archive.org/web/20060526095202/http://home.soka.ac.jp/~unemi/LispProlog",
@@ -9774,11 +9776,6 @@
                   {
                      "section": "Mercurial",
                      "entries": [
-                        {
-                           "url": "http://foozy.bitbucket.org/hgbook-ja/index.ja.html",
-                           "title": "Mercurial: The Definitive Guide",
-                           "author": "Bryan O'Sullivan,"
-                        },
                         {
                            "url": "https://mmitou.hatenadiary.org/entry/20100501/1272680474",
                            "title": "Mercurial チュートリアル hginit.com の和訳",
@@ -10423,17 +10420,13 @@
                            "author": "広井誠"
                         },
                         {
-                           "url": "https://www.pllab.riec.tohoku.ac.jp/smlsharp/docs/3.0/ja/manual.xhtml",
-                           "title": "プログラミング言語SML#解説",
-                           "author": "大堀淳, 上野 雄大"
-                        },
-                        {
-                           "url": "https://www.pllab.riec.tohoku.ac.jp/smlsharp/smlIntroSlidesJP.pdf",
+                           "url": "https://web.archive.org/web/20231212034642/https://www.pllab.riec.tohoku.ac.jp/smlsharp/smlIntroSlidesJP.pdf",
                            "title": "プログラミング言語Standard ML入門",
                            "author": "大堀淳",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -44587,11 +44580,6 @@
                            "author": "Anisul Islam"
                         },
                         {
-                           "url": "https://w3programmers.com/bangla/html-basics/",
-                           "title": "HTML Tutorial in Bangla",
-                           "author": "w3programmers"
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLNMnAEqLBwmo2aAHG1hT41QCgYV3366gp",
                            "title": "HTML5 | HTML Tutorial For Beginners",
                            "author": "Hablu Programmer"
@@ -44694,11 +44682,6 @@
                   {
                      "section": "Java",
                      "entries": [
-                        {
-                           "url": "https://dimikcomputing.com/course/javaee-online-course/",
-                           "title": "জাভা এন্টারপ্রাইজ এডিশন",
-                           "author": "দ্বিমিক কম্পিউটিং"
-                        },
                         {
                            "url": "https://youtube.com/playlist?list=PL82MewGFQkx1jjozz7I98Yjanw8n6p9HP",
                            "title": "Java Bangla (বাংলা) tutorial for beginners",
@@ -60276,11 +60259,6 @@
                            "url": "https://www.youtube.com/playlist?list=PLFIM0718LjIUGpY8wmE41W7rTJo_3Y46-",
                            "title": "JavaScript Lanjutan",
                            "author": "Web Programming UNPAS"
-                        },
-                        {
-                           "url": "https://devsaurus.com/javascript-module",
-                           "title": "JavaScript Module",
-                           "author": "Devsaurus"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PL-CtdCApEFH8SS0Gsj9_a0cC0jypFEoSg",
