@@ -9145,7 +9145,7 @@
                      "section": "CoffeeScript",
                      "entries": [
                         {
-                           "url": "https://blog.bokuweb.me/entry/2015/01/06/190240",
+                           "url": "https://bokuweb.hatenablog.com/entry/2015/01/06/190240",
                            "title": "CoffeeScript基礎文法最速マスター",
                            "author": "@bokuweb"
                         },
@@ -9405,7 +9405,7 @@
                            "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "http://tutorial.rubymotion.jp",
+                           "url": "https://github.com/RubyMotionJP/rubymotion-tutorial/tree/japanese",
                            "title": "RubyMotion Tutorial: Ruby で iOS アプリを作ろう",
                            "author": "Clay Allsopp,"
                         }
@@ -9434,12 +9434,13 @@
                            "author": "広井誠"
                         },
                         {
-                           "url": "http://seiza.dip.jp/link/files/writingrobustjavacode.pdf",
+                           "url": "https://web.archive.org/web/20191208203727/http://seiza.dip.jp/link/files/writingrobustjavacode.pdf",
                            "title": "頑健なJavaプログラムの書き方",
                            "author": "Scott W. Ambler,",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -9493,7 +9494,7 @@
                            "author": "azu"
                         },
                         {
-                           "url": "http://www.nct9.ne.jp/m_hiroi/light/javascript.html",
+                           "url": "http://www.nct9.ne.jp/m_hiroi/js/index.html",
                            "title": "お気楽 JavaScript プログラミング超入門",
                            "author": "広井誠"
                         },
@@ -9729,7 +9730,7 @@
                            "author": "Paul Graham,"
                         },
                         {
-                           "url": "http://lambda.bugyo.tk/cdr/mwl",
+                           "url": "https://lambda.zick.run/cdr/mwl/",
                            "title": "マンガで分かるLisp(Manga Guide to Lisp)",
                            "author": "λ組"
                         }
@@ -30577,12 +30578,13 @@
                            "author": "Marc Peter Deisenroth, A Aldo Faisal, Cheng Soon Ong"
                         },
                         {
-                           "url": "https://hagan.okstate.edu/NNDesign.pdf",
+                           "url": "https://web.archive.org/web/20260506210934/https://hagan.okstate.edu/NNDesign.pdf",
                            "title": "Neural Network Design (2nd Edition)",
                            "author": "Martin T. Hagan, Howard B. Demuth, Mark H. Beale, Orlando De Jesús",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "http://neuralnetworksanddeeplearning.com",
@@ -31583,7 +31585,7 @@
                                  ]
                               },
                               {
-                                 "url": "https://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/INF551/course.pdf",
+                                 "url": "https://www.lix.polytechnique.fr/Labo/Samuel.Mimram/teaching/pp/course.pdf",
                                  "title": "PROGRAM = PROOF",
                                  "author": "Samuel Mimram",
                                  "notes": [
@@ -31669,12 +31671,13 @@
                            "author": "David Harel, Rami Marelly"
                         },
                         {
-                           "url": "http://www.usingcsp.com/cspbook.pdf",
+                           "url": "https://web.archive.org/web/20250104082500/http://www.usingcsp.com/cspbook.pdf",
                            "title": "Communicating Sequential Processes",
                            "author": "Tony Hoare",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://www.jackkinsella.ie/books/confessions_of_an_unintentional_cto",
