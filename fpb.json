@@ -987,12 +987,13 @@
                                  ]
                               },
                               {
-                                 "url": "https://www.cybersecurity.cz/data/slovnik_v310.pdf",
+                                 "url": "https://web.archive.org/web/20250807002441/https://www.cybersecurity.cz/data/slovnik_v310.pdf",
                                  "title": "Výkladový slovník Kybernetické bezpečnosti",
                                  "author": "Petr Jirásek, Luděk Novák, Josef Požár",
                                  "notes": [
                                     "PDF"
-                                 ]
+                                 ],
+                                 "accessNotes": " :card_file_box: archived"
                               }
                            ]
                         },
@@ -4418,12 +4419,13 @@
                            "section": "Vue.js",
                            "entries": [
                               {
-                                 "url": "https://www.cs.tlu.ee/teemaderegister/get_file.php?id=715",
+                                 "url": "https://web.archive.org/web/20260807161735/https://www.cs.tlu.ee/teemaderegister/get_file.php?id=715",
                                  "title": "Vue.js raamistiku õppematerjal",
                                  "author": "Fred Korts",
                                  "notes": [
                                     "PDF"
-                                 ]
+                                 ],
+                                 "accessNotes": " :card_file_box: archived"
                               }
                            ]
                         }
@@ -4460,11 +4462,6 @@
                         {
                            "url": "https://progeopik.cs.ut.ee",
                            "title": "Programmeerimise õpik",
-                           "author": "Tartu Ülikooli Arvutiteaduse Instituut"
-                        },
-                        {
-                           "url": "https://courses.cs.ut.ee/MTAT.03.100/2012_fall/uploads/opik/00_eessona.html",
-                           "title": "Pythoni algteadmised",
                            "author": "Tartu Ülikooli Arvutiteaduse Instituut"
                         },
                         {
@@ -5695,12 +5692,13 @@
                      "section": "Processing",
                      "entries": [
                         {
-                           "url": "https://fr.flossmanuals.net/processing/",
+                           "url": "https://web.archive.org/web/20140529103131/https://fr.flossmanuals.net/processing/",
                            "title": "Processing",
                            "author": "Œuvre collective",
                            "notes": [
                               "HTML"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -5778,7 +5776,7 @@
                      "section": "Rocq Prover",
                      "entries": [
                         {
-                           "url": "http://www.labri.fr/perso/casteran/CoqArt/",
+                           "url": "https://www.labri.fr/perso/casteran/CoqArt/",
                            "title": "Le Coq'Art (V8)",
                            "author": "Yves Bertot, Pierre Castéran"
                         }
@@ -7187,12 +7185,13 @@
                            ]
                         },
                         {
-                           "url": "https://arsiteknologi.com/wp-content/uploads/Pemrograman_Berbasis_Objek_Modern_dengan_PHP_Google_Play_Book.pdf",
+                           "url": "https://web.archive.org/web/20201022025653/https://arsiteknologi.com/wp-content/uploads/Pemrograman_Berbasis_Objek_Modern_dengan_PHP_Google_Play_Book.pdf",
                            "title": "Pemrograman Berbasis Objek Modern dengan PHP",
                            "author": "Muhamad Surya Iksanudin",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://endangcahyapermana.files.wordpress.com/2016/03/belajar-singkat-pemrograman-berorientasi-objek-dengan-php5.pdf",
@@ -7201,10 +7200,6 @@
                            "notes": [
                               "PDF"
                            ]
-                        },
-                        {
-                           "url": "http://achmatim.net/2009/04/15/buku-gratis-pemrograman-web-dengan-php-dan-mysql/",
-                           "title": "Pemrograman Web dengan PHP dan MySQL"
                         },
                         {
                            "url": "https://gilacoding.com/upload/file/PHP%20Dasar%20Tutorial.pdf",
@@ -23883,11 +23878,12 @@
                            "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "http://soldiersofmobile.com/przybornik/przybornik_8_02.pdf",
+                           "url": "https://web.archive.org/web/20220314155508/http://soldiersofmobile.com/przybornik/przybornik_8_02.pdf",
                            "title": "Przybornik pragmatycznego programisty Android",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -23974,10 +23970,6 @@
                      "section": "<a id=\"csharp\">",
                      "entries": [
                         {
-                           "url": "http://kurs.aspnetmvc.pl/Csharp",
-                           "title": "Darmowy kurs C#"
-                        },
-                        {
                            "url": "http://zajacmarek.com/kurs-c-sharp/",
                            "title": "Kurs C#",
                            "author": "Marek Zając"
@@ -23992,12 +23984,13 @@
                            "title": "Programowanie w języku C#"
                         },
                         {
-                           "url": "http://c-sharp.ue.katowice.pl/ksiazka/c_sharp_wer2_0.pdf",
+                           "url": "https://web.archive.org/web/20240714101101/http://c-sharp.ue.katowice.pl/ksiazka/c_sharp_wer2_0.pdf",
                            "title": "Wstęp do programowania w C#",
                            "author": "Anna Kempa, Tomasz Staś",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -27391,14 +27384,16 @@
                            "title": "Problem Solving with Algorithms and Data Structures"
                         },
                         {
-                           "url": "https://younglinux.info/oopython.php",
+                           "url": "https://web.archive.org/web/20200131165058/https://younglinux.info/oopython.php",
                            "title": "Python. Введение в объектно-ориентированное программирование",
-                           "author": "C. Шапошникова"
+                           "author": "C. Шапошникова",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "https://younglinux.info/python.php",
+                           "url": "https://web.archive.org/web/20200131165119/https://younglinux.info/python.php",
                            "title": "Python. Введение в программирование",
-                           "author": "C. Шапошникова"
+                           "author": "C. Шапошникова",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://devpractice.ru/book-python-lessons",
@@ -27500,11 +27495,6 @@
                            "url": "http://linux.yaroslavl.ru/docs/prog/ruby.html",
                            "title": "Руководство пользователя",
                            "author": "matz"
-                        },
-                        {
-                           "url": "http://www.shokhirev.com/mikhail/ruby/ltp/title.html",
-                           "title": "Учись программировать",
-                           "author": "Крис Пайн"
                         },
                         {
                            "url": "https://ru.wikibooks.org/wiki/Ruby",
@@ -28241,14 +28231,6 @@
                   {
                      "section": "Algorithms & Data Structures",
                      "entries": [
-                        {
-                           "url": "https://github.com/GauravWalia19/Free-Algorithms-Books/blob/main/Library/src/JAVASCRIPT/A-Common-Sense-Guide-to-Data-Structures-and-Algorithms-Level-Up-Your-Core-Programming-Skills.pdf",
-                           "title": "A Common-Sense Guide to Data Structures & Algorithms",
-                           "author": "Jay Wengrow",
-                           "notes": [
-                              "PDF"
-                           ]
-                        },
                         {
                            "url": "https://web.archive.org/web/20191020195105/http://www0.cs.ucl.ac.uk/staff/W.Langdon/ftp/papers/poli08_fieldguide.pdf",
                            "title": "A Field Guide To Genetic Programming",
@@ -29793,6 +29775,14 @@
                         {
                            "url": "http://www.redbook.io",
                            "title": "Readings in Database Systems, 5th Ed."
+                        },
+                        {
+                           "url": "https://github.com/sqlint/sqlint-free-sql-handbook",
+                           "title": "SQL from Zero to Interview-Ready",
+                           "author": "SQLint",
+                           "notes": [
+                              "PDF, EPUB, Markdown"
+                           ]
                         },
                         {
                            "url": "https://people.cs.aau.dk/~csj/Thesis/",
@@ -36511,10 +36501,6 @@
                            "title": "网易斯坦福大学公开课：iOS 7应用开发字幕文件"
                         },
                         {
-                           "url": "http://nilsun.github.io/apple-watch/",
-                           "title": "Apple Watch开发初探"
-                        },
-                        {
                            "url": "http://zh-google-styleguide.readthedocs.org/en/latest/google-objc-styleguide/",
                            "title": "Google Objective-C Style Guide 中文版"
                         },
@@ -36889,10 +36875,6 @@
                               {
                                  "url": "https://github.com/fakefish/react-webpack-cookbook",
                                  "title": "React webpack-cookbook"
-                              },
-                              {
-                                 "url": "http://fraserxu.me/intro-to-react/",
-                                 "title": "React.js 入门教程"
                               },
                               {
                                  "url": "https://discountry.github.io/react/",
@@ -37387,8 +37369,9 @@
                            "title": "Rust 宏小册"
                         },
                         {
-                           "url": "https://course.rs",
-                           "title": "Rust 语言圣经"
+                           "url": "https://web.archive.org/web/20220309064127/https://course.rs/",
+                           "title": "Rust 语言圣经",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://github.com/photino/rust-notes",
@@ -38468,14 +38451,6 @@
                      "section": "JavaScript",
                      "entries": [
                         {
-                           "url": "https://20minjs.com",
-                           "title": "20 Min JS",
-                           "author": "Agustinus Theodorus, Chris Bongers, Mark Volkmann, et al.",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
                            "url": "https://devmode.fm",
                            "title": "devMode.fm",
                            "author": "Andrew Welch, Ryan Ire­lan, Patrick Harrington, Jonathan Melville, Michael Rog, Earl John­ston, Mar­i­on Newlevant, Lau­ren Dorman, Matt Stein, Jen­nifer Blumberg",
@@ -38789,14 +38764,6 @@
                                  "url": "https://epicreact.dev/podcast",
                                  "title": "Epic React",
                                  "author": "Kent C. Dodds",
-                                 "notes": [
-                                    "podcast"
-                                 ]
-                              },
-                              {
-                                 "url": "https://www.reactnativenerds.com",
-                                 "title": "React Native Nerds",
-                                 "author": "Spencer Carli, Jonathan Wheat",
                                  "notes": [
                                     "podcast"
                                  ]
@@ -39911,14 +39878,6 @@
                            "notes": [
                               "podcast"
                            ]
-                        },
-                        {
-                           "url": "http://rubyshow.com",
-                           "title": "The Ruby Show",
-                           "author": "Peter Cooper, Jason Seifer",
-                           "notes": [
-                              "podcast"
-                           ]
                         }
                      ],
                      "subsections": []
@@ -40290,12 +40249,13 @@
                            ]
                         },
                         {
-                           "url": "https://cosasdeinternet.fm/episodios",
+                           "url": "https://web.archive.org/web/20240828000030/https://www.cosasdeinternet.fm/episodios",
                            "title": "Cosas de Internet",
                            "author": "Santiago Espinosa, Laura Rojas Aponte",
                            "notes": [
                               "podcast"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://www.dia30.mx",
@@ -40383,13 +40343,13 @@
                            ]
                         },
                         {
-                           "url": "https://masalladelainnovacion.com/todos-los-podcasts/",
+                           "url": "https://web.archive.org/web/20250115015121/https://masalladelainnovacion.com/todos-los-podcasts/",
                            "title": "Más allá de la innovación",
                            "author": "Philippe Lardy, Rosa Cano, Jose Miguel Parella, Paco Estrada, Mónica del Valle, Beatriz Ferrolasa",
                            "notes": [
                               "podcast"
                            ],
-                           "accessNotes": "Última Actualización: Julio 2021"
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://mixx.io/podcasts",
@@ -40754,7 +40714,7 @@
                            ]
                         },
                         {
-                           "url": "https://devenv.pl/podcast/",
+                           "url": "https://open.spotify.com/show/1c75ktJFLeWlL4SACikIg8",
                            "title": "Dev Env",
                            "author": "Adrian Piętka, Bartłomiej Michalski, Mateusz Konieczny",
                            "notes": [
@@ -41091,13 +41051,6 @@
                            ]
                         },
                         {
-                           "url": "http://devnaestrada.com.br",
-                           "title": "DevNaEstrada",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLJ_lIzJ_Nd1TZ6i4HjMuBycyhwhUqlxtI",
                            "title": "Engineering Sessions S01",
                            "author": "Carlos Nogueira",
@@ -41137,13 +41090,6 @@
                            ]
                         },
                         {
-                           "url": "https://blog.lambda3.com.br/category/podcast",
-                           "title": "Lambda3",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLHA9dlpmDGwJJO2Q6eR60R7tjMidaEFY5",
                            "title": "M1 Podcast",
                            "author": "Startup Life",
@@ -41152,7 +41098,7 @@
                            ]
                         },
                         {
-                           "url": "https://jovemnerd.com.br/playlist/nerdtech",
+                           "url": "https://jovemnerd.com.br/podcasts/nerdtech",
                            "title": "NerdTech (Jovem Nerd)",
                            "notes": [
                               "podcast"
@@ -41533,13 +41479,6 @@
                            "notes": [
                               "Podcast"
                            ]
-                        },
-                        {
-                           "url": "http://apptractor.ru/AndroidDev",
-                           "title": "Android Dev",
-                           "notes": [
-                              "Podcast"
-                           ]
                         }
                      ],
                      "subsections": []
@@ -41580,16 +41519,6 @@
                            "notes": [
                               "Screencast"
                            ]
-                        }
-                     ],
-                     "subsections": []
-                  },
-                  {
-                     "section": "Haskell",
-                     "entries": [
-                        {
-                           "url": "https://bananasandlenses.net",
-                           "title": "Бананы и Линзы"
                         }
                      ],
                      "subsections": []
@@ -41748,7 +41677,7 @@
                      "section": "PHP",
                      "entries": [
                         {
-                           "url": "http://5minphp.ru",
+                           "url": "https://5minphp.mave.digital",
                            "title": "Пятиминутка PHP",
                            "notes": [
                               "Podcast"
@@ -41917,14 +41846,6 @@
                            ]
                         },
                         {
-                           "url": "https://letstech.libsyn.com",
-                           "title": "Let's tech-podden",
-                           "author": "Henrik Enström",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
                            "url": "https://modermodemet.se",
                            "title": "Modermodemet",
                            "notes": [
@@ -41980,13 +41901,6 @@
                            "title": "devPod",
                            "notes": [
                               "screencast"
-                           ]
-                        },
-                        {
-                           "url": "https://kodpod.live",
-                           "title": "kodpod",
-                           "notes": [
-                              "podcast"
                            ]
                         },
                         {
@@ -50336,8 +50250,9 @@
                            ]
                         },
                         {
-                           "url": "https://learnquery.infinum.com",
-                           "title": "learn:query"
+                           "url": "https://web.archive.org/web/20230801235305/https://learnquery.infinum.com/",
+                           "title": "learn:query",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://www.youtube.com/watch?v=BI1o2H9z9fo",
@@ -51986,12 +51901,6 @@
                      "section": "Markdown",
                      "entries": [
                         {
-                           "url": "https://lab.github.com/githubtraining/communicating-using-markdown",
-                           "title": "Communicating using Markdown",
-                           "author": "GitHub Learning Lab",
-                           "accessNotes": "GitHub account or email address required"
-                        },
-                        {
                            "url": "https://masteringmarkdown.com",
                            "title": "MasteringMarkdown",
                            "author": "Wesbos"
@@ -52526,8 +52435,9 @@
                            "title": "Berkeley's Structure and Interpretation of Computer Programs"
                         },
                         {
-                           "url": "https://www.codesdope.com/python-introduction",
-                           "title": "Codesdope"
+                           "url": "https://web.archive.org/web/20200919083839/https://www.codesdope.com/python-introduction",
+                           "title": "Codesdope",
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PLZoTAELRMXVNUL99R4bDlVYsncUNvwUBB",
@@ -55160,11 +55070,6 @@
                            "title": "Aplicaciones Web Avanzadas (2014)"
                         },
                         {
-                           "url": "https://open-bootcamp.com/cursos/angular",
-                           "title": "Bootcamp Angular gratis",
-                           "author": "Open Bootcamp"
-                        },
-                        {
                            "url": "https://www.pildorasinformaticas.es/course/css-avanzado-desde-0",
                            "title": "CSS Básico a Avanzado",
                            "author": "Juan Díaz",
@@ -56459,59 +56364,12 @@
                "index": {},
                "sections": [
                   {
-                     "section": "<a id=\"cpp\">",
-                     "entries": [
-                        {
-                           "url": "https://campus.gov.il/course/course-v1-basmach-pc264/",
-                           "title": "מבוא לתכנות בשפת C++‎",
-                           "notes": [
-                              "קמפוסIL‎ ובסמ״ח"
-                           ]
-                        }
-                     ],
-                     "subsections": []
-                  },
-                  {
                      "section": "Python",
                      "entries": [
-                        {
-                           "url": "https://campus.gov.il/course/course-v1-cs-gov-cs-nextpy102/",
-                           "title": "Next.py –‎ הצעד הבא שלך בפייתון",
-                           "notes": [
-                              "קמפוסIL‎ והמרכז לחינוך סייבר"
-                           ]
-                        },
-                        {
-                           "url": "https://campus.gov.il/course/cs-gov-cs-networkpy103-2020-1/",
-                           "title": "network.py‎ לתכנת במרחב הרשת",
-                           "notes": [
-                              "קמפוסIL‎ והמרכז לחינוך סייבר"
-                           ]
-                        },
                         {
                            "url": "https://youtube.com/playlist?list=PL1ZSrkGSJEGMgiAaEx1Cw3khbdDXGx_6i",
                            "title": "Python Course Hebrew",
                            "author": "Geek of Automation‏"
-                        },
-                        {
-                           "url": "https://campus.gov.il/course/course-v1-cs-gov_cs_selfpy101/",
-                           "title": "Self.py –‎ הדרך שלך ללמוד פייתון",
-                           "notes": [
-                              "קמפוסIL‎ והמרכז לחינוך סייבר"
-                           ]
-                        }
-                     ],
-                     "subsections": []
-                  },
-                  {
-                     "section": "R",
-                     "entries": [
-                        {
-                           "url": "https://campus.gov.il/course/telhai-acd-rfp4-telhai-r/",
-                           "title": "מבוא לתכנות ועיבוד נתונים בשפת R‏",
-                           "notes": [
-                              "קמפוסIL‎ ומכללת תל־חי"
-                           ]
                         }
                      ],
                      "subsections": []
@@ -61894,19 +61752,6 @@
                      "subsections": []
                   },
                   {
-                     "section": "PHP",
-                     "entries": [
-                        {
-                           "url": "https://bilgen.academy/course/view.php?id=508",
-                           "title": "PHP. Веб-дизайнның динамикалық базасының құрылуы.",
-                           "notes": [
-                              "BEGINNER"
-                           ]
-                        }
-                     ],
-                     "subsections": []
-                  },
-                  {
                      "section": "Python",
                      "entries": [
                         {
@@ -64210,12 +64055,13 @@
                      "section": "Python",
                      "entries": [
                         {
-                           "url": "https://www.flynerd.pl/tag/python-kurs",
+                           "url": "https://web.archive.org/web/20260511172846/https://www.flynerd.pl/tag/python-kurs",
                            "title": "Kurs online Python dla początkujących",
                            "author": "Małgorzata Łyczywek AKA Rita",
                            "notes": [
                               "HTML"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PL3yDCQ6GKeEyBOF0gZyBvihDv6n0GNsdm",
@@ -66001,11 +65847,6 @@
                            "author": "Bóson Treinamentos"
                         },
                         {
-                           "url": "https://www.datascienceacademy.com.br/course?courseid=python-fundamentos",
-                           "title": "Python Fundamentos para Análise de Dados",
-                           "author": "Data Science Academy"
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLbIBj8vQhvm34qAAEEH_PdL2tMG9rz-P7",
                            "title": "Python Orientado a Objetos Python POO",
                            "author": "Otávio Miranda"
@@ -66175,16 +66016,9 @@
                            ]
                         },
                         {
-                           "url": "https://onebitcode.com/course/ruby-puro/",
-                           "title": "Ruby Puro",
-                           "author": "One Bit Code",
-                           "notes": [
-                              "Site One Bit Code"
-                           ]
-                        },
-                        {
-                           "url": "http://guides.railsgirls.com/guides-ptbr/",
-                           "title": "Tutorial Rails Girls"
+                           "url": "https://web.archive.org/web/20221218131256/https://guides.railsgirls.com/guides-ptbr/",
+                           "title": "Tutorial Rails Girls",
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -75596,6 +75430,11 @@
                            "notes": [
                               "Tutorial in shell"
                            ]
+                        },
+                        {
+                           "url": "https://learn-git.jrsjackson26.workers.dev",
+                           "title": "Learn Git",
+                           "author": "Jonny Jackson"
                         },
                         {
                            "url": "https://learngitbranching.js.org",
