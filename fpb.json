@@ -2634,7 +2634,7 @@
                            "author": "Python Argentina"
                         },
                         {
-                           "url": "http://jorgesanchez.net",
+                           "url": "https://jorgesanchez.net",
                            "title": "Apuntes Completos de Desarrollo Web",
                            "author": "Jorge Sánchez"
                         },
@@ -2915,7 +2915,7 @@
                            "section": "Misceláneos",
                            "entries": [
                               {
-                                 "url": "http://97cosas.com/programador/",
+                                 "url": "https://97cosas.com/programador/",
                                  "title": "97 cosas que todo programador debería saber",
                                  "author": "Kevlin Henney,",
                                  "notes": [
@@ -2939,7 +2939,7 @@
                                  ]
                               },
                               {
-                                 "url": "http://emanchado.github.io/camino-mejor-programador/downloads/camino_2013-01-19_0688b6e.html",
+                                 "url": "https://emanchado.github.io/camino-mejor-programador/downloads/camino_2013-01-19_0688b6e.html",
                                  "title": "El camino a un mejor programador",
                                  "author": "Esteban Manchado Velázquez, Joaquín Caraballo Moreno, Yeray Darias Camacho",
                                  "notes": [
@@ -2948,7 +2948,7 @@
                                  "otherLinks": [
                                     {
                                        "title": "PDF, ePub",
-                                       "url": "http://emanchado.github.io/camino-mejor-programador/"
+                                       "url": "https://emanchado.github.io/camino-mejor-programador/"
                                     }
                                  ]
                               },
@@ -2982,7 +2982,7 @@
                            "section": "Sistemas Operativos",
                            "entries": [
                               {
-                                 "url": "http://sistop.org/pdf/sistemas_operativos.pdf",
+                                 "url": "https://sistop.org/pdf/sistemas_operativos.pdf",
                                  "title": "Fundamentos de Sistemas Operativos",
                                  "author": "Gunnar Wolf, Esteban Ruiz, Federico Bergero, Erwin Meza, et al.",
                                  "notes": [
@@ -2990,7 +2990,7 @@
                                  ]
                               },
                               {
-                                 "url": "http://sistop.gwolf.org/html/biblio/Sistemas_Operativos_-_Luis_La_Red_Martinez.pdf",
+                                 "url": "https://sistop.gwolf.org/html/biblio/Sistemas_Operativos_-_Luis_La_Red_Martinez.pdf",
                                  "title": "Sistemas Operativos",
                                  "author": "David Luis la Red Martinez",
                                  "notes": [
@@ -3050,7 +3050,7 @@
                            ]
                         },
                         {
-                           "url": "http://antares.sip.ucm.es/cpareja/libroCPP/",
+                           "url": "https://antares.sip.ucm.es/cpareja/libroCPP/",
                            "title": "Ejercicios de programación creativos y recreativos en C++",
                            "author": "Luis Llana, Carlos Gregorio, Raquel Martínez, Pedro Palao, Cristóbal Pareja",
                            "notes": [
@@ -3118,7 +3118,7 @@
                            ]
                         },
                         {
-                           "url": "http://git-scm.com/book/es/",
+                           "url": "https://git-scm.com/book/es/",
                            "title": "Pro Git",
                            "author": "Scott Chacon, Ben Straub,",
                            "notes": [
@@ -3168,7 +3168,7 @@
                            ]
                         },
                         {
-                           "url": "http://www.cs.us.es/~jalonso/publicaciones/Piensa_en_Haskell.pdf",
+                           "url": "https://www.cs.us.es/~jalonso/publicaciones/Piensa_en_Haskell.pdf",
                            "title": "Piensa en Haskell (ejercicios de programación funcional)",
                            "author": "José A. Alonso Jiménez, Mª José Hidalgo Doblado",
                            "notes": [
@@ -3213,7 +3213,7 @@
                            ]
                         },
                         {
-                           "url": "http://interfacesweb.github.io/unidades/",
+                           "url": "https://interfacesweb.github.io/unidades/",
                            "title": "Diseño de Interfaces Web",
                            "author": "Pedro Prieto",
                            "notes": [
@@ -3229,7 +3229,7 @@
                            ]
                         },
                         {
-                           "url": "http://es.learnlayout.com",
+                           "url": "https://es.learnlayout.com",
                            "title": "Estructura con CSS",
                            "author": "Greg Smith, Isaac Durazo,",
                            "notes": [
@@ -3365,7 +3365,7 @@
                            ]
                         },
                         {
-                           "url": "http://static1.1.sqspcdn.com/static/f/923743/14770633/1416082087870/JavaEE.pdf",
+                           "url": "https://static1.1.sqspcdn.com/static/f/923743/14770633/1416082087870/JavaEE.pdf",
                            "title": "Tutorial básico de Java EE",
                            "author": "Abraham Otero",
                            "notes": [
@@ -3373,7 +3373,7 @@
                            ]
                         },
                         {
-                           "url": "http://static1.1.sqspcdn.com/static/f/923743/15025126/1320942755733/Tutorial_de_Maven_3_Erick_Camacho.pdf",
+                           "url": "https://static1.1.sqspcdn.com/static/f/923743/15025126/1320942755733/Tutorial_de_Maven_3_Erick_Camacho.pdf",
                            "title": "Tutorial introducción a Maven 3",
                            "author": "Erick Camacho",
                            "notes": [
@@ -3519,7 +3519,7 @@
                            "section": "D3.js",
                            "entries": [
                               {
-                                 "url": "http://gcoch.github.io/D3-tutorial/index.html",
+                                 "url": "https://gcoch.github.io/D3-tutorial/index.html",
                                  "title": "Tutorial de D3",
                                  "author": "Scott Murray,",
                                  "notes": [
@@ -3546,7 +3546,7 @@
                                  ]
                               },
                               {
-                                 "url": "http://mundosica.github.io/tutorial_hispano_jQuery/",
+                                 "url": "https://mundosica.github.io/tutorial_hispano_jQuery/",
                                  "title": "Manual de jQuery",
                                  "author": "MundoSICA, et al.",
                                  "notes": [
@@ -3567,7 +3567,7 @@
                                  ]
                               },
                               {
-                                 "url": "http://nodejskoans.com",
+                                 "url": "https://nodejskoans.com",
                                  "title": "Introducción a Node.js a través de Koans",
                                  "author": "Arturo Muñoz de la Torre",
                                  "notes": [
@@ -3994,7 +3994,7 @@
                            ]
                         },
                         {
-                           "url": "http://opentechschool.github.io/python-beginners/es_CL/",
+                           "url": "https://opentechschool.github.io/python-beginners/es_CL/",
                            "title": "Introducción a Programando con Python",
                            "author": "OpenTechSchool, et al.",
                            "notes": [
@@ -4063,7 +4063,7 @@
                            "section": "Web2py",
                            "entries": [
                               {
-                                 "url": "http://www.web2py.com/books/default/chapter/41",
+                                 "url": "https://www.web2py.com/books/default/chapter/41",
                                  "title": "Web2py - Manual de Referencia Completo, 5a Edición",
                                  "author": "Massimo Di Pierro,",
                                  "notes": [
@@ -4101,7 +4101,7 @@
                            ]
                         },
                         {
-                           "url": "http://rubytutorial.wikidot.com/introduccion",
+                           "url": "https://rubytutorial.wikidot.com/introduccion",
                            "title": "Ruby tutorial o cómo pasar un buen rato programando",
                            "author": "Andrés Suárez García",
                            "notes": [
@@ -4143,7 +4143,7 @@
                      "section": "R",
                      "entries": [
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/Risk-Cartas-sobre-Estadistica.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/Risk-Cartas-sobre-Estadistica.pdf",
                            "title": "Cartas sobre Estadística de la Revista Argentina de Bioingeniería",
                            "author": "Marcelo R. Risk",
                            "notes": [
@@ -4151,7 +4151,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/Rivera-Tutorial_Sweave.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/Rivera-Tutorial_Sweave.pdf",
                            "title": "Generación automática de reportes con R y LaTeX",
                            "author": "Mario Alfonso Morales Rivera",
                            "notes": [
@@ -4159,7 +4159,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/grafi3.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/grafi3.pdf",
                            "title": "Gráficos Estadísticos con R",
                            "author": "Juan Carlos Correa, Nelfi González",
                            "notes": [
@@ -4167,7 +4167,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/R-intro-1.1.0-espanol.1.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/R-intro-1.1.0-espanol.1.pdf",
                            "title": "Introducción a R",
                            "author": "R Development Core Team,",
                            "notes": [
@@ -4175,7 +4175,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/curso-R.Diaz-Uriarte.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/curso-R.Diaz-Uriarte.pdf",
                            "title": "Introducción al uso y programación del sistema estadístico R",
                            "author": "Ramón Díaz-Uriarte",
                            "notes": [
@@ -4183,7 +4183,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/Saez-Castillo-RRCmdrv21.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/Saez-Castillo-RRCmdrv21.pdf",
                            "title": "Métodos Estadísticos con R y R Commander",
                            "author": "Antonio José Sáez Castillo",
                            "notes": [
@@ -4191,7 +4191,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/Optimizacion_Matematica_con_R_Volumen_I.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/Optimizacion_Matematica_con_R_Volumen_I.pdf",
                            "title": "Optimización Matemática con R: Volúmen I",
                            "author": "Enrique Gabriel Baquela, Andrés Redchuk",
                            "notes": [
@@ -4199,7 +4199,7 @@
                            ]
                         },
                         {
-                           "url": "http://cran.r-project.org/doc/contrib/rdebuts_es.pdf",
+                           "url": "https://cran.r-project.org/doc/contrib/rdebuts_es.pdf",
                            "title": "R para Principiantes",
                            "author": "Michel Schinz, Philipp Haller,",
                            "notes": [
@@ -4213,7 +4213,7 @@
                      "section": "Scala",
                      "entries": [
                         {
-                           "url": "http://www.scala-lang.org/docu/files/ScalaTutorial-es_ES.pdf",
+                           "url": "https://www.scala-lang.org/docu/files/ScalaTutorial-es_ES.pdf",
                            "title": "Manual de Scala para programadores Java",
                            "author": "Emmanuel Paradis,",
                            "notes": [
@@ -4255,7 +4255,7 @@
                      "section": "SQL",
                      "entries": [
                         {
-                           "url": "http://jorgesanchez.net/manuales/sql/intro-sql-sql2016.html",
+                           "url": "https://jorgesanchez.net/manuales/sql/intro-sql-sql2016.html",
                            "title": "Manual de SQL",
                            "author": "Jorge Sanchez Asenjo",
                            "notes": [
@@ -4276,7 +4276,7 @@
                      "section": "Subversion",
                      "entries": [
                         {
-                           "url": "http://svnbook.red-bean.com/nightly/es/index.html",
+                           "url": "https://svnbook.red-bean.com/nightly/es/index.html",
                            "title": "Control de versiones con Subversion",
                            "author": "Ben Collins-Sussman, Brian W. Fitzpatrick, C. Michael Pilato",
                            "notes": [
@@ -13721,7 +13721,7 @@
                         {
                            "url": "https://www.erlang-in-anger.com",
                            "title": "Stuff Goes Bad: Erlang in Anger",
-                           "author": "Fred Herbert",
+                           "author": "Fred Hebert",
                            "notes": [
                               "PDF"
                            ]
@@ -67097,6 +67097,33 @@
                            ]
                         },
                         {
+                           "url": "https://stepik.org/course/223120",
+                           "title": "PROкод: курс по Python для начинающих",
+                           "author": "PROкод",
+                           "notes": [
+                              "Stepik",
+                              "BEG"
+                           ]
+                        },
+                        {
+                           "url": "https://stepik.org/course/225142",
+                           "title": "PROкод: продвинутый курс по Python",
+                           "author": "PROкод",
+                           "notes": [
+                              "Stepik",
+                              "INT"
+                           ]
+                        },
+                        {
+                           "url": "https://stepik.org/course/300030",
+                           "title": "PROкод: HTTP и REST API на Python для начинающих",
+                           "author": "PROкод",
+                           "notes": [
+                              "Stepik",
+                              "BEG"
+                           ]
+                        },
+                        {
                            "url": "http://dfedorov.spb.ru/python3",
                            "title": "Python: быстрый старт",
                            "author": "Дмитрий Фёдоров",
@@ -67113,12 +67140,30 @@
                            ]
                         },
                         {
+                           "url": "https://stepik.org/course/294049",
+                           "title": "Python на практике: Каникулы Багги. Пайтландия",
+                           "author": "PROкод",
+                           "notes": [
+                              "Stepik",
+                              "BEG"
+                           ]
+                        },
+                        {
                            "url": "https://stepik.org/course/512",
                            "title": "Python: основы и применение",
                            "author": "Константин Зайцев, Антон Гардер",
                            "notes": [
                               "Stepik",
                               "INT"
+                           ]
+                        },
+                        {
+                           "url": "https://stepik.org/course/279318",
+                           "title": "Python с нуля: Пайтландия. Книга 1",
+                           "author": "PROкод",
+                           "notes": [
+                              "Stepik",
+                              "BEG"
                            ]
                         }
                      ],
@@ -75125,6 +75170,11 @@
                            "author": "W3Schools"
                         },
                         {
+                           "url": "https://github.com/phyver/GameShell",
+                           "title": "GameShell",
+                           "author": "Pierre Hyvernat, Rodolphe Lepigre"
+                        },
+                        {
                            "url": "https://explainshell.com",
                            "title": "Help messages will explain everything",
                            "author": "explainshell"
@@ -75634,6 +75684,11 @@
                            "url": "https://s3onghyun.github.io/nvim-edu/",
                            "title": "nvim-edu",
                            "author": "s3onghyun"
+                        },
+                        {
+                           "url": "https://www.vimninja.com/vimtutor",
+                           "title": "Vimtutor online",
+                           "author": "VimNinja"
                         }
                      ],
                      "subsections": [
@@ -76161,6 +76216,14 @@
                      "section": "PostgreSQL",
                      "entries": [
                         {
+                           "url": "https://pgexercises.com",
+                           "title": "PostgreSQL Exercises",
+                           "author": "Alisdair Owens",
+                           "notes": [
+                              "CC BY-SA"
+                           ]
+                        },
+                        {
                            "url": "https://www.postgresqltutorial.com",
                            "title": "PostgreSQL Tutorial"
                         },
@@ -76491,6 +76554,11 @@
                            "url": "https://a1lab.tech/sql/introduction",
                            "title": "SQL Introduction",
                            "author": "A1Lab"
+                        },
+                        {
+                           "url": "https://mystery.knightlab.com",
+                           "title": "SQL Murder Mystery",
+                           "author": "Joon Park, Cathy He"
                         },
                         {
                            "url": "https://www.tutlane.com/tutorial/sql-server",
@@ -77195,6 +77263,11 @@
                   {
                      "section": "HTML and CSS",
                      "entries": [
+                        {
+                           "url": "https://matinmonshizadeh.github.io/animation-handbook/",
+                           "title": "Animation Handbook",
+                           "author": "Matin Monshizadeh"
+                        },
                         {
                            "url": "https://build.layoutit.com",
                            "title": "Bootstrap Builder",
