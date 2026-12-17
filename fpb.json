@@ -5716,6 +5716,15 @@
                            ]
                         },
                         {
+                           "url": "https://uotinitiative.org/fr/en-introduction-to-python-programming-2b1fl",
+                           "title": "Introduction à la programmation Python",
+                           "author": "Udayan Das, Aubrey Lawson, Chris Mayfield, Narges Norouzi,",
+                           "notes": [
+                              "HTML",
+                              "CC BY"
+                           ]
+                        },
+                        {
                            "url": "https://python-guide-fr.readthedocs.io/fr/latest/",
                            "title": "Le guide de l’auto-stoppeur pour Python!",
                            "author": "Kenneth Reitz",
@@ -30688,6 +30697,15 @@
                            "author": "Binny Mathews, Omair Aasim"
                         },
                         {
+                           "url": "https://udlbook.github.io/udlbook/",
+                           "title": "Understanding Deep Learning",
+                           "author": "Simon J.D. Prince",
+                           "notes": [
+                              "PDF",
+                              "CC BY-NC-ND"
+                           ]
+                        },
+                        {
                            "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning",
                            "title": "Understanding Machine Learning: From Theory to Algorithms",
                            "author": "Shai Shalev-Shwartz, Shai Ben-David"
@@ -32233,6 +32251,16 @@
                            "notes": [
                               "HTML"
                            ]
+                        },
+                        {
+                           "url": "https://surly.ohreallymedia.com",
+                           "title": "Surly: The Surl and Curl Cookbook",
+                           "author": "Stewart Rogers",
+                           "notes": [
+                              "HTML",
+                              "CC BY-ND"
+                           ],
+                           "accessNotes": " :construction: in process"
                         },
                         {
                            "url": "http://www.tcpipguide.com/free/t_toc.htm",
@@ -46493,6 +46521,11 @@
                                  "notes": [
                                     "DeepLearning.AI"
                                  ]
+                              },
+                              {
+                                 "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+                                 "title": "LLM Zoomcamp",
+                                 "author": "DataTalks.Club"
                               },
                               {
                                  "url": "https://learn.activeloop.ai/courses/rag",
@@ -76280,6 +76313,11 @@
                            "title": "Learn Python"
                         },
                         {
+                           "url": "https://codeshack.io/learn/python/",
+                           "title": "Learn Python",
+                           "author": "CodeShack"
+                        },
+                        {
                            "url": "https://techbeamers.com/python-tutorial-step-by-step/",
                            "title": "Learn Python Step by Step"
                         },
@@ -76311,6 +76349,11 @@
                            "url": "https://www.learndatasci.com/tutorials/python-pandas-tutorial-complete-introduction-for-beginners/",
                            "title": "Python Pandas Tutorial: A Complete Introduction for Beginners",
                            "author": "George McIntire, Brendan Martin, Lauren Washington"
+                        },
+                        {
+                           "url": "https://converzent.com/academy/python/practice/",
+                           "title": "Python Practice Exercises for Beginners",
+                           "author": "Converzent Academy"
                         },
                         {
                            "url": "https://www.geeksforgeeks.org/python-programming-language/",
