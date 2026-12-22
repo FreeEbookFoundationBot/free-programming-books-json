@@ -21716,7 +21716,7 @@
                            ]
                         },
                         {
-                           "url": "https://dogukancengiz.com/assets/Zero-to-Beginner-Rust.pdf",
+                           "url": "https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf",
                            "title": "Zero to Beginner Rust",
                            "author": "Muhammed Doğukan Cengiz",
                            "notes": [
@@ -22319,6 +22319,14 @@
                            "author": "Philip Greenspun",
                            "notes": [
                               "HTML"
+                           ]
+                        },
+                        {
+                           "url": "https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/",
+                           "title": "SQL Interview Preparation Handbook",
+                           "author": "Amr Abdelkarem",
+                           "notes": [
+                              "PDF"
                            ]
                         },
                         {
@@ -35168,6 +35176,15 @@
                      "section": "<a id=\"yapay-zeka\">",
                      "entries": [
                         {
+                           "url": "https://berkantshn.github.io/claude-code-baslangic-rehberi/",
+                           "title": "Claude Code Türkçe Rehber",
+                           "author": "FALCREB",
+                           "notes": [
+                              "HTML",
+                              "CC BY"
+                           ]
+                        },
+                        {
                            "url": "https://tr.d2l.ai/d2l-tr-pytorch.pdf",
                            "title": "Derin Öğrenmeye Dalış",
                            "author": "Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola",
@@ -46445,6 +46462,11 @@
                                  "notes": [
                                     "DeepLearning.AI"
                                  ]
+                              },
+                              {
+                                 "url": "https://www.youtube.com/watch?v=FU6900gZJvE",
+                                 "title": "Claude Code Fundamentals: prompting, not coding",
+                                 "author": "Prompt It Yourself"
                               },
                               {
                                  "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rPOWA-omMM6STXaWW4FvJT8",
@@ -76587,6 +76609,10 @@
                         {
                            "url": "https://www.codecademy.com/courses/learn-sql",
                            "title": "SQL at Codecademy"
+                        },
+                        {
+                           "url": "https://sqlbun.fyi",
+                           "title": "SQL Bun"
                         },
                         {
                            "url": "https://a1lab.tech/sql/introduction",
