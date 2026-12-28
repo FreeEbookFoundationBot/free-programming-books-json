@@ -376,6 +376,99 @@
             },
             {
                "language": {
+                  "code": "be",
+                  "name": "Belarusian"
+               },
+               "index": {},
+               "sections": [
+                  {
+                     "section": "Language Agnostic",
+                     "entries": [
+                        {
+                           "url": "https://e-padruchnik.adu.by/books/informatika/informatika_10kl_Kotay_bel_2020.pdf",
+                           "title": "Інфарматыка: вучэбны дапаможнік для 10 класа (2020)",
+                           "author": "У. М. Котаў, А. І. Лапо, Ю. А. Быкадораў, А. М. Вайцеховіч,",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
+                           "url": "https://e-padruchnik.adu.by/books/informatika/infarmatika_11kl_Kotay_bel_2021.pdf",
+                           "title": "Інфарматыка: вучэбны дапаможнік для 11 класа (2021)",
+                           "author": "У. М. Котаў, А. І. Лапо, Ю. А. Быкадораў, А. М. Вайцеховіч,",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
+                           "url": "https://e-padruchnik.adu.by/books/informatika/Informatika_6kl_Kotov_bel_2024.pdf",
+                           "title": "Інфарматыка: вучэбны дапаможнік для 6 класа (2024)",
+                           "author": "У. М. Котаў, Н. П. Макарава, А. І. Лапо, А. М. Вайцеховіч,",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
+                           "url": "https://e-padruchnik.adu.by/books/informatika/Informatika_7kl_Kotov_bel_2025.pdf",
+                           "title": "Інфарматыка: вучэбны дапаможнік для 7 класа (2025)",
+                           "author": "У. М. Котаў, А. І. Лапо,",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
+                           "url": "https://e-padruchnik.adu.by/books/informatika/Informatika_8kl_Kotov_bel_2026.pdf",
+                           "title": "Інфарматыка: вучэбны дапаможнік для 8 класа (2026)",
+                           "author": "У. М. Котаў, А. І. Лапо, Ю. А. Быкадораў,",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
+                           "url": "https://e-padruchnik.adu.by/books/informatika/informatika_9kl_Kotov_bel_2019.pdf",
+                           "title": "Інфарматыка: вучэбны дапаможнік для 9 класа (2019)",
+                           "author": "У. М. Котаў, А. І. Лапо, Ю. А. Быкадораў, А. М. Вайцеховіч,",
+                           "notes": [
+                              "PDF"
+                           ]
+                        }
+                     ],
+                     "subsections": []
+                  },
+                  {
+                     "section": "Python",
+                     "entries": [
+                        {
+                           "url": "https://learnxinyminutes.com/be/python/",
+                           "title": "Learn Python in Y minutes",
+                           "author": "LearnXinYMinutes,",
+                           "notes": [
+                              "HTML",
+                              "CC BY-SA"
+                           ]
+                        }
+                     ],
+                     "subsections": []
+                  },
+                  {
+                     "section": "R",
+                     "entries": [
+                        {
+                           "url": "https://learnxinyminutes.com/be/r/",
+                           "title": "Learn R in Y minutes",
+                           "author": "LearnXinYMinutes,",
+                           "notes": [
+                              "HTML",
+                              "CC BY-SA"
+                           ]
+                        }
+                     ],
+                     "subsections": []
+                  }
+               ]
+            },
+            {
+               "language": {
                   "code": "bg",
                   "name": "Bulgarian"
                },
@@ -4552,7 +4645,7 @@
                      "section": "شبکه",
                      "entries": [
                         {
-                           "url": "http://networksciencebook.com",
+                           "url": "https://networksciencebook.com",
                            "title": "علم شبکه",
                            "author": "آلبرت لازلو باراباسی"
                         }
@@ -4599,7 +4692,7 @@
                      "section": "HTML and CSS",
                      "entries": [
                         {
-                           "url": "http://fa.learnlayout.com",
+                           "url": "https://fa.learnlayout.com",
                            "title": "یادگیری پیکربندی با CSS‏"
                         }
                      ],
@@ -4623,7 +4716,7 @@
                      "section": "JavaScript",
                      "entries": [
                         {
-                           "url": "http://eloquentjs.ir",
+                           "url": "https://eloquentjs.ir",
                            "title": "جاوااسکریپت شیوا",
                            "author": "مارین هاوربک, مهران عفتی‏",
                            "notes": [
@@ -4831,7 +4924,7 @@
                            "author": "Wikikirjasto"
                         },
                         {
-                           "url": "http://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=c_esittaja",
+                           "url": "https://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=c_esittaja",
                            "title": "C-ohjelmointi"
                         },
                         {
@@ -4869,7 +4962,7 @@
                            "title": "C++-ohjelmointi"
                         },
                         {
-                           "url": "http://www.nic.funet.fi/c++opas/",
+                           "url": "https://www.nic.funet.fi/c++opas/",
                            "title": "C++-opas",
                            "author": "Aleksi Kallio"
                         },
@@ -4949,7 +5042,7 @@
                            "author": "Wikikirjasto"
                         },
                         {
-                           "url": "http://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=php_01",
+                           "url": "https://www.ohjelmointiputka.net/oppaat/opas.php?tunnus=php_01",
                            "title": "PHP-ohjelmointi"
                         }
                      ],
@@ -6313,7 +6406,7 @@
                      "section": "Ada",
                      "entries": [
                         {
-                           "url": "http://mek.oszk.hu/01200/01256/index.phtml",
+                           "url": "https://mek.oszk.hu/01200/01256/index.phtml",
                            "title": "Az Ada programozási nyelv",
                            "author": "Kozics Sándor",
                            "notes": [
@@ -6378,7 +6471,7 @@
                      "section": "Java",
                      "entries": [
                         {
-                           "url": "http://mek.oszk.hu/01400/01404/index.phtml",
+                           "url": "https://mek.oszk.hu/01400/01404/index.phtml",
                            "title": "CORBA-alapú elosztott alkalmazások",
                            "author": "Csizmazia Balázs",
                            "notes": [
@@ -6386,7 +6479,7 @@
                            ]
                         },
                         {
-                           "url": "http://mek.oszk.hu/00800/00889/index.phtml",
+                           "url": "https://mek.oszk.hu/00800/00889/index.phtml",
                            "title": "Fantasztikus programozás",
                            "author": "Bátfai Mária Erika, Bátfai Norbert",
                            "notes": [
@@ -7023,11 +7116,6 @@
                                  "url": "https://www.duniailkom.com/tutorial-belajar-library-react-js/",
                                  "title": "Tutorial Belajar Library React JS",
                                  "author": "Duniailkom"
-                              },
-                              {
-                                 "url": "https://mfikri.com/artikel/reactjs-pemula",
-                                 "title": "Tutorial React JS Untuk Pemula (React Hooks)",
-                                 "author": "Mfikri"
                               }
                            ]
                         },
@@ -7097,14 +7185,6 @@
                            "title": "Node.js Handbook: Berbahasa Indonesia",
                            "author": "Bona Tua",
                            "accessNotes": "Membutuhkan akun Google Play Books atau email yang valid"
-                        },
-                        {
-                           "url": "https://mfikri.com/artikel/tutorial-nodejs",
-                           "title": "Tutorial Node js untuk pemula Full Tutorial",
-                           "author": "Mfikri",
-                           "notes": [
-                              "HTML"
-                           ]
                         }
                      ],
                      "subsections": []
@@ -7279,10 +7359,6 @@
                                  "url": "https://www.petanikode.com/tutorial/codeigniter/",
                                  "title": "Tutorial CodeIgniter 3 & 4",
                                  "accessNotes": " :construction: dalam proses"
-                              },
-                              {
-                                 "url": "http://mfikri.com/artikel/tutorial-codeigniter4",
-                                 "title": "Tutorial CodeIgniter 4"
                               }
                            ]
                         },
@@ -9845,9 +9921,10 @@
                            "accessNotes": " :card_file_box: archived"
                         },
                         {
-                           "url": "https://fn7.hatenadiary.org/entry/20100203/1265207098",
+                           "url": "https://web.archive.org/web/20241126162630/https://fn7.hatenadiary.org/entry/20100203/1265207098",
                            "title": "Objective-C 最速基礎文法マスター",
-                           "author": "@fn7"
+                           "author": "@fn7",
+                           "accessNotes": " :card_file_box: archived"
                         }
                      ],
                      "subsections": []
@@ -17627,8 +17704,13 @@
                            "author": "David A. Curry"
                         },
                         {
-                           "url": "http://upstart.ubuntu.com/cookbook/",
-                           "title": "Upstart Intro, Cookbook and Best Practises"
+                           "url": "https://web.archive.org/web/20230322064449/http://upstart.ubuntu.com/cookbook/",
+                           "title": "Upstart Intro, Cookbook and Best Practises",
+                           "author": "James Hunt, Clint Byrum",
+                           "notes": [
+                              "HTML"
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "http://www.akkadia.org/drepper/cpumemory.pdf",
@@ -17950,11 +18032,12 @@
                            ]
                         },
                         {
-                           "url": "http://www.maths.dundee.ac.uk/software/MatlabNotes.pdf",
+                           "url": "https://web.archive.org/web/20210302184146/http://www.maths.dundee.ac.uk/software/MatlabNotes.pdf",
                            "title": "An Introduction to MATLAB",
                            "notes": [
                               "PDF"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "http://www.intechopen.com/books/applications-of-matlab-in-science-and-engineering",
@@ -18315,7 +18398,7 @@
                            "otherLinks": [
                               {
                                  "title": "PDF",
-                                 "url": "https://download.pingcap.org/tidb-stable-en-manual.pdf"
+                                 "url": "https://download.pingcap.com/tidb-stable-en-manual.pdf"
                               }
                            ]
                         }
@@ -20014,12 +20097,13 @@
                            ]
                         },
                         {
-                           "url": "https://python101.pythonlibrary.org",
+                           "url": "https://web.archive.org/web/20260309033724/https://python101.pythonlibrary.org/",
                            "title": "Python 101",
                            "author": "Michael Driscoll",
                            "notes": [
                               "HTML, TEXT"
-                           ]
+                           ],
+                           "accessNotes": " :card_file_box: archived"
                         },
                         {
                            "url": "https://docs.python.org/2/download.html",
@@ -23541,7 +23625,7 @@
                      "section": "Linux",
                      "entries": [
                         {
-                           "url": "http://eimaung.com/ubuntu-for-you",
+                           "url": "https://eimaung.com/ubuntu-for-you",
                            "title": "Ubuntu Linux for You",
                            "author": "Ei Maung",
                            "notes": [
@@ -23591,7 +23675,7 @@
                      "section": "Python",
                      "entries": [
                         {
-                           "url": "http://books.saturngod.net/programming_basic/",
+                           "url": "https://books.saturngod.net/programming_basic/",
                            "title": "Programming Basic For Beginner",
                            "author": "Saturngod"
                         }
@@ -23616,7 +23700,7 @@
                      "section": "Web Development",
                      "entries": [
                         {
-                           "url": "http://eimaung.com/professional-web-developer",
+                           "url": "https://eimaung.com/professional-web-developer",
                            "title": "Professional Web Developer",
                            "author": "Ei Maung",
                            "notes": [
@@ -24227,7 +24311,7 @@
                            "author": "Wikibooks"
                         },
                         {
-                           "url": "https://www.w3big.com/pl/perl/default.html",
+                           "url": "https://web.archive.org/web/20251012023950/https://www.w3big.com/pl/perl/default.html",
                            "title": "Samouczek Perl",
                            "author": "w3big.com"
                         }
@@ -25558,6 +25642,15 @@
                   {
                      "section": "Lua",
                      "entries": [
+                        {
+                           "url": "https://github.com/kennedy-hkdv/ebook-lua-do-zero",
+                           "title": "Lua do Zero",
+                           "author": "Kennedy",
+                           "notes": [
+                              "HTML",
+                              "CC BY"
+                           ]
+                        },
                         {
                            "url": "http://www.lua.org/manual/5.2/pt/",
                            "title": "Manual de Referência de Lua 5.2"
@@ -28758,6 +28851,14 @@
                            ]
                         },
                         {
+                           "url": "http://www.masfoundations.org/download.html",
+                           "title": "Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations",
+                           "author": "Yoav Shoham, Kevin Leyton-Brown",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
                            "url": "https://link.springer.com/book/10.1007/978-3-030-43582-0",
                            "title": "On the Path to AI: Law’s prophecies and the conceptual foundations of the machine learning age",
                            "author": "Thomas D. Grant, Damon J. Wischik",
@@ -30789,6 +30890,14 @@
                            ]
                         },
                         {
+                           "url": "https://algo.inria.fr/flajolet/Publications/book.pdf",
+                           "title": "Analytic Combinatorics",
+                           "author": "Philippe Flajolet, Robert Sedgewick",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
                            "url": "http://djm.cc/library/Analytic_Geometry_Siceloff_Wentworth_Smith_edited.pdf",
                            "title": "Analytic Geometry (1922)",
                            "author": "Lewis Parker Siceloff, George Wentworth, David Eugene Smith",
@@ -30818,6 +30927,14 @@
                            "url": "https://www.jirka.org/ra/",
                            "title": "Basic Analysis: Introduction to Real Analysis",
                            "author": "Jiří Lebl"
+                        },
+                        {
+                           "url": "https://sites.stat.columbia.edu/gelman/book/",
+                           "title": "Bayesian Data Analysis",
+                           "author": "Andrew Gelman et al.",
+                           "notes": [
+                              "PDF"
+                           ]
                         },
                         {
                            "url": "https://github.com/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers",
@@ -33317,6 +33434,14 @@
                            ]
                         },
                         {
+                           "url": "https://people.cs.georgetown.edu/jthaler/ProofsArgsAndZK.pdf",
+                           "title": "Proofs, Arguments, and Zero-Knowledge",
+                           "author": "Justin Thaler",
+                           "notes": [
+                              "PDF"
+                           ]
+                        },
+                        {
                            "url": "https://leanpub.com/secops-bit-by-bit",
                            "title": "SecOps Bit By Bit: Roadmap for First-Time CTOs and Startup Founders",
                            "author": "Alex Yarotsky",
@@ -35236,7 +35361,7 @@
                      "section": "Haskell",
                      "entries": [
                         {
-                           "url": "http://haskell.trygub.com",
+                           "url": "https://haskell.trygub.com",
                            "title": "Вивчить собі Хаскела на велике щастя!",
                            "author": "Міран Ліповача"
                         }
@@ -35247,7 +35372,7 @@
                      "section": "JavaScript",
                      "entries": [
                         {
-                           "url": "http://understandinges6.denysdovhan.com",
+                           "url": "https://understandinges6.denysdovhan.com",
                            "title": "Розуміння ECMAScript 6",
                            "author": "Денис Довгань",
                            "notes": [
@@ -35271,7 +35396,7 @@
                      "section": "Language Agnostic",
                      "entries": [
                         {
-                           "url": "http://designpatterns.andriybuday.com",
+                           "url": "https://designpatterns.andriybuday.com",
                            "title": "Дизайн-патерни - просто, як двері",
                            "author": "Андрій Будай"
                         }
@@ -35533,7 +35658,7 @@
                            "title": "鸟哥的 Linux 私房菜 基础学习篇"
                         },
                         {
-                           "url": "https://tinylab.gitbooks.io/elinux/content/zh/",
+                           "url": "https://github.com/tinyclub/elinux/blob/master/zh/README.md",
                            "title": "嵌入式 Linux 知识库 (eLinux.org 中文版)"
                         },
                         {
@@ -37591,7 +37716,7 @@
                                  "title": "Deno 钻研之术"
                               },
                               {
-                                 "url": "https://chenshenhai.com/deno_note",
+                                 "url": "https://github.com/chenshenhai/deno_note",
                                  "title": "Deno进阶开发笔记",
                                  "author": "大深海"
                               }
@@ -38838,6 +38963,14 @@
                                  ]
                               },
                               {
+                                 "url": "https://www.callstack.com/podcast",
+                                 "title": "React Universe On Air",
+                                 "author": "Mike Grabowski, Mike Chudziak, Satyajit Sahoo, Michał Pierzchała, et al.",
+                                 "notes": [
+                                    "podcast"
+                                 ]
+                              },
+                              {
                                  "url": "https://www.telerik.com/react-wednesdays",
                                  "title": "React Wednesdays",
                                  "author": "Kathryn Grayson Nanz",
@@ -38851,14 +38984,6 @@
                                  "author": "Cassio Zen",
                                  "notes": [],
                                  "manualReviewRequired": true
-                              },
-                              {
-                                 "url": "https://www.callstack.com/podcast-react-native-show",
-                                 "title": "The React Native Show",
-                                 "author": "Mike Grabowski, Mike Chudziak, Satyajit Sahoo, Michał Pierzchała, et al.",
-                                 "notes": [
-                                    "screencast"
-                                 ]
                               }
                            ]
                         }
@@ -39144,14 +39269,6 @@
                            "url": "http://www.computer.org/web/computingnow/oncomputing",
                            "title": "IEEE Software's \"On Computing\" with Grady Booch",
                            "author": "Grady Booch",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
-                           "url": "https://developer.ibm.com/podcasts/in-the-open-with-luke-and-joe/",
-                           "title": "In the Open with Luke and Joe",
-                           "author": "Luke Schantz, Joe Sepi",
                            "notes": [
                               "podcast"
                            ]
@@ -39530,14 +39647,6 @@
                            "url": "https://emerj.com/ai-in-financial-services-podcast/",
                            "title": "Emerj: The AI in Financial Services Podcast",
                            "author": "Daniel Faggella",
-                           "notes": [
-                              "podcast"
-                           ]
-                        },
-                        {
-                           "url": "https://developer.ibm.com/podcasts/high-performance-computing-and-ai-podcast/",
-                           "title": "High-performance computing and AI podcast",
-                           "author": "IBM",
                            "notes": [
                               "podcast"
                            ]
@@ -40616,7 +40725,7 @@
                            ]
                         },
                         {
-                           "url": "https://code-garage.fr/podcast-code-garage",
+                           "url": "https://code-garage.com/podcast",
                            "title": "Code-Garage",
                            "notes": [
                               "podcast"
@@ -40874,7 +40983,7 @@
                            ]
                         },
                         {
-                           "url": "http://databasecast.com.br",
+                           "url": "https://databasecast.com.br",
                            "title": "DatabaseCast",
                            "notes": [
                               "podcast"
@@ -40944,7 +41053,7 @@
                      "section": "Game development",
                      "entries": [
                         {
-                           "url": "http://www.podquest.com.br",
+                           "url": "https://www.podquest.com.br",
                            "title": "Podquest",
                            "notes": [
                               "podcast"
@@ -41128,7 +41237,7 @@
                            ]
                         },
                         {
-                           "url": "http://hipsters.tech",
+                           "url": "https://hipsters.tech",
                            "title": "Hipsters Ponto Tech",
                            "notes": [
                               "podcast"
@@ -41411,7 +41520,7 @@
                      "section": "Новости и Разработка ПО",
                      "entries": [
                         {
-                           "url": "http://www.2capitals.space",
+                           "url": "https://www.2capitals.space",
                            "title": "Две Столицы - Уютный подкаст IT панков",
                            "notes": [
                               "Podcast"
@@ -41446,7 +41555,7 @@
                            ]
                         },
                         {
-                           "url": "http://razbor-poletov.com",
+                           "url": "https://razbor-poletov.com",
                            "title": "Разбор полётов",
                            "notes": [
                               "Podcast"
@@ -41558,7 +41667,7 @@
                      "section": "Gulp",
                      "entries": [
                         {
-                           "url": "http://learn.javascript.ru/screencast/gulp",
+                           "url": "https://learn.javascript.ru/screencast/gulp",
                            "title": "Скринкаст по Gulp",
                            "author": "Илья Кантор",
                            "notes": [
@@ -43147,11 +43256,6 @@
                            "author": "codeZone‏"
                         },
                         {
-                           "url": "https://www.youtube.com/playlist?list=PLknwEmKsW8OuTqUDaFRBiAViDZ5uI3VcE",
-                           "title": "Javascript Tutorial |‏ كورس جافا سكريبت كامل",
-                           "author": "Abdelrahman Gamal‏"
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLDoPjvoNmBAwSrfBPERTnCmWAbcMAwG9O",
                            "title": "JavaScript Unit Testing With Jest‏",
                            "author": "Elzero Web School‏"
@@ -43620,11 +43724,6 @@
                            "url": "https://www.youtube.com/playlist?list=PLX1bW_GeBRhBUAlLChHYX3BmtU0NBe30-",
                            "title": "ASP.NET Core Long Videos‏",
                            "author": "Codographia‏"
-                        },
-                        {
-                           "url": "https://www.youtube.com/playlist?list=PLwj1YcMhLRN1T3fIb-JDa4xNFfVQoljGI",
-                           "title": "ASP.NET Identity‏",
-                           "author": "Khalid ESSAADANI‏"
                         },
                         {
                            "url": "https://www.youtube.com/playlist?list=PLwj1YcMhLRN1T3fIb-JDa4xNFfVQoljGI",
@@ -54446,7 +54545,7 @@
                            "title": "Arquitecturas Distribuidas (2012)"
                         },
                         {
-                           "url": "https://www.edx.org/course/bases-matematicas-algebra-upvalenciax-bma101x-2",
+                           "url": "https://www.edx.org/learn/algebra/universitat-politecnica-de-valencia-bases-matematicas-algebra",
                            "title": "Bases Matemáticas: Álgebra"
                         },
                         {
@@ -54724,11 +54823,11 @@
                            ]
                         },
                         {
-                           "url": "https://www.edx.org/course/excel-upvalenciax-xls101x-1",
+                           "url": "https://www.edx.org/learn/computer-science/universitat-politecnica-de-valencia-excel-fundamentals",
                            "title": "Excel 1 - Básico"
                         },
                         {
-                           "url": "https://www.edx.org/course/excel-2-gestion-de-datos-upvalenciax-xls201x",
+                           "url": "https://www.edx.org/learn/computer-science/universitat-politecnica-de-valencia-excel-data-management",
                            "title": "Excel 2 - Gestión de Datos"
                         },
                         {
@@ -59966,11 +60065,6 @@
                         {
                            "url": "https://www.youtube.com/playlist?list=PLFIM0718LjIXmbwX0dEsoRVX-PC16vmuw",
                            "title": "CSS Grid",
-                           "author": "Web Programming UNPAS"
-                        },
-                        {
-                           "url": "https://www.youtube.com/playlist?list=PLFIM0718LjIVCmrSWbZPKCccCkfFw-Naa",
-                           "title": "CSS Layouting",
                            "author": "Web Programming UNPAS"
                         },
                         {
@@ -67213,6 +67307,14 @@
                            ]
                         },
                         {
+                           "url": "https://kodumka.ru/courses/python",
+                           "title": "Python с нуля для ЕГЭ по информатике",
+                           "author": "Кодумка",
+                           "notes": [
+                              "BEG"
+                           ]
+                        },
+                        {
                            "url": "https://stepik.org/course/279318",
                            "title": "Python с нуля: Пайтландия. Книга 1",
                            "author": "PROкод",
@@ -68491,11 +68593,6 @@
                            "url": "https://www.youtube.com/playlist?list=PLC2mgeYbYNm9keJjsA95jKa4EUVLd7mQP",
                            "title": "C++ Language Tutorials",
                            "author": "Telugu Computer World"
-                        },
-                        {
-                           "url": "https://www.youtube.com/playlist?list=PLC2mgeYbYNm9keJjsA95jKa4EUVLd7mQP",
-                           "title": "C++ Programming in Telugu - Complete Tutorial in 14 Hours",
-                           "author": "Telugu Computer World"
                         }
                      ],
                      "subsections": []
@@ -68922,10 +69019,6 @@
                            "author": "Telugu Web Guru"
                         },
                         {
-                           "url": "https://www.youtube.com/playlist?list=PLh6Yk2rpZu2JgeekeyLRQcwZsfLNbW8zQ",
-                           "title": "Object oriented programming with python- Telugu Web Guru"
-                        },
-                        {
                            "url": "https://www.youtube.com/playlist?list=PLC2mgeYbYNm-3aTUq98pbmrA3P1_m-aJR",
                            "title": "Python in Telugu - Step by Step Tutorials",
                            "author": "Telugu Computer World"
@@ -68933,11 +69026,6 @@
                         {
                            "url": "https://www.youtube.com/watch?v=fP9IvI4qu80",
                            "title": "Python in Telugu For Beginners - Complete Tutorial in 10 Hours",
-                           "author": "Telugu Computer World"
-                        },
-                        {
-                           "url": "https://www.youtube.com/playlist?list=PLC2mgeYbYNm-3aTUq98pbmrA3P1_m-aJR",
-                           "title": "Python in Telugu - Step by Step Tutorials",
                            "author": "Telugu Computer World"
                         },
                         {
@@ -69040,7 +69128,7 @@
                      "section": "C",
                      "entries": [
                         {
-                           "url": "http://marcuscode.com/lang/c",
+                           "url": "https://marcuscode.com/lang/c",
                            "title": "ภาษา C",
                            "author": "MarcusCode"
                         }
@@ -69051,7 +69139,7 @@
                      "section": "<a id=\"csharp\">",
                      "entries": [
                         {
-                           "url": "http://marcuscode.com/lang/csharp",
+                           "url": "https://marcuscode.com/lang/csharp",
                            "title": "ภาษา C#",
                            "author": "MarcusCode"
                         }
@@ -73528,6 +73616,15 @@
                            ]
                         },
                         {
+                           "url": "https://www.vimninja.com/keyboard",
+                           "title": "Vim Keyboard Cheat Sheet",
+                           "author": "VimNinja",
+                           "notes": [
+                              "HTML, PDF",
+                              "CC BY"
+                           ]
+                        },
+                        {
                            "url": "https://aurelio.net/vim/vim-medio.txt",
                            "title": "Vim Médio (pt)",
                            "author": "Aurelio Marinho Jargas",
@@ -75220,6 +75317,11 @@
                            "author": "W3Schools"
                         },
                         {
+                           "url": "https://endlesslinuxpractice.com",
+                           "title": "Endless Linux Practice",
+                           "author": "Ted"
+                        },
+                        {
                            "url": "https://github.com/phyver/GameShell",
                            "title": "GameShell",
                            "author": "Pierre Hyvernat, Rodolphe Lepigre"
@@ -75275,6 +75377,11 @@
                            "url": "https://www.geeksforgeeks.org/artificial-intelligence/generative-ai-tutorial/",
                            "title": "Generative AI tutorial",
                            "author": "GeeksforGeeks"
+                        },
+                        {
+                           "url": "https://www.colorgpt.io/coding-agent",
+                           "title": "Zero to Coding Agent",
+                           "author": "ColorGPT"
                         }
                      ],
                      "subsections": []
@@ -76857,6 +76964,22 @@
                },
                "index": {},
                "sections": [
+                  {
+                     "section": "Bash",
+                     "entries": [
+                        {
+                           "url": "https://endlesslinuxpractice.com/zh/",
+                           "title": "Endless Linux Practice",
+                           "author": "Ted"
+                        },
+                        {
+                           "url": "https://learngitbranching.js.org/?locale=zh_CN",
+                           "title": "Learn Git Branching",
+                           "author": "Peter M Cottle"
+                        }
+                     ],
+                     "subsections": []
+                  },
                   {
                      "section": "Golang",
                      "entries": [
